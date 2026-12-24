@@ -103,3 +103,5 @@ label.dk-l{display:block;font-weight:700;margin:8px 0 4px}
 
 .dk-mine{font:700 .8em/1 var(--ff,Barlow),sans-serif;background:#fbe3a4;border-radius:6px;padding:3px 8px;white-space:nowrap}.dk-steps{margin:8px 0 14px;padding-left:22px}.dk-steps li{margin:6px 0}
 .dk-room{margin:4px 0 0}.dk-room:empty{display:none}
+
+.dk-count{margin:10px 0 0}
